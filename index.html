@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Операция «Яблоко» — Сбор средств</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Операция «Яблоко»</h1>
+      <div class="goal-block">
+        <div class="goal-label">ЦЕЛЬ:</div>
+        <div class="goal-value" id="goalValue">20 000 <span class="shekel">₪</span></div>
+        <div class="apple-badge" aria-hidden="true">
+          <!-- Apple-like SVG (simple stylized apple, not the official trademark file) -->
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16.365 2.5c-.728.02-2.02.53-2.712 1.29-.596.65-1.12 1.8-.934 2.86.988.04 2.075-.5 2.702-1.31.64-.83 1.215-1.95.944-2.84z" fill="currentColor"/>
+            <path d="M20.21 7.47c-1.06-1.24-2.63-1.93-4.2-1.95-1.01-.01-2.05.5-2.74.5-.71 0-1.9-.48-3.13-.48-1.54 0-3.12.79-4.18 2.04C2.49 10.34 3.02 15.5 5.26 18.8c1.02 1.41 2.3 3.01 3.93 2.95 1.58-.07 2.17-1.02 4.08-1.02 1.9 0 2.44 1.02 3.94 1 1.7-.02 2.78-1.45 3.78-2.89 1.12-1.6 1.58-3.15 1.6-3.23-.04-.02-3.05-1.17-3.37-4.64-.24-2.64 1.65-3.88 1.76-3.97-.97-1.4-2.48-1.96-3.83-1.98z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="goal-sub">на гаджеты Apple</div>
+      </div>
+    </header>
+
+    <main class="main">
+      <h2>СОБРАНО: <span id="collectedValue">6 200</span> <span class="shekel">₪</span></h2>
+
+      <div class="progress-wrap">
+        <div class="progress" id="progressBar"><div class="progress-inner" id="progressInner" style="width:31%"></div></div>
+        <div class="progress-percent" id="progressPercent">31.0 %</div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-label">Цель</div>
+          <div class="stat-value" id="statGoal">20 000 ₪</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Осталось собрать</div>
+          <div class="stat-value" id="statLeft">13 800 ₪</div>
+        </div>
+      </div>
+
+      <div class="donation-card">
+        <label for="donationInput">Сделать пожертвование, шек</label>
+        <div class="donate-row">
+          <input id="donationInput" type="number" min="0" value="1000" />
+          <button id="donateBtn">Пожертвовать</button>
+        </div>
+        <div class="hint">Пример: 500 / 1000 / 2000</div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Собранные средства идут на покупку гаджетов Apple.
+      <div class="site-benefits">
+        <h3>Преимущества сайта</h3>
+        <ul>
+          <li>Простой и понятный интерфейс для донатов.</li>
+          <li>Адаптивный дизайн — работает на мобильных и десктопах.</li>
+          <li>Лёгкая интеграция с платёжными формами (PayPal, Stripe, локальные PSP).</li>
+          <li>Возможность быстро обновлять цель и сумму вручную.</li>
+          <li>Минимальный набор файлов — легко хостить на любом статическом хостинге.</li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
